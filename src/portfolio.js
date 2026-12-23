@@ -1,263 +1,205 @@
-/* Change this file to get your personal Portfolio */
+// Toàn bộ nội dung của trang nằm trong file này.
+// Muốn sửa chữ, thêm dự án hay chứng chỉ thì chỉ cần sửa ở đây.
 
-// To change portfolio colors globally go to the  _globalColor.scss file
-
-import emoji from "react-easy-emoji";
-import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
-
-// Splash Screen
-
-const splashScreen = {
-  enabled: true, // set false to disable splash screen
-  animation: splashAnimation,
-  duration: 2000 // Set animation duration as per your animation
+export const profile = {
+  name: "Bùi Minh Tân",
+  role: "Sinh viên năm 4, song ngành Công nghệ Thông tin và Sư phạm Tin học, Trường Đại học Sư phạm TP.HCM.",
+  intro:
+    "Mình làm web và ứng dụng AI cho việc dạy và học. Gần đây nhất là website Khám phá TP.HCM cho học sinh tiểu học và BookSwap, nơi sinh viên trong trường trao đổi sách.",
+  email: "tan210905@gmail.com",
+  phone: "0394952938",
+  github: "https://github.com/MinhTan210905",
+  linkedin: "https://linkedin.com/in/tan-minh-lm10"
 };
 
-// Summary And Greeting Section
-
-const illustration = {
-  animated: true // Set to false to use static SVG
+export const plot = {
+  caption: (total, total150) =>
+    `${total} điểm sạc xe điện trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} điểm có công suất từ 150 kW.`
 };
 
-/* seo */
-const seo = {
-  title: "Bùi Minh Tân | Portfolio",
-  description:
-    "Portfolio cá nhân của Bùi Minh Tân - Sinh viên Song ngành CNTT & Sư phạm Tin học HCMUE.",
-  og: {
-    title: "Bùi Minh Tân Portfolio",
-    type: "website",
-    url: "https://minhtan210905.github.io/"
+export const research = {
+  title: "Nghiên cứu",
+  paper: {
+    name: "Thiết kế ứng dụng “No code” điểm danh lớp học ngoại khóa",
+    source:
+      "TNU Journal of Science and Technology, 230(07), trang 188–197, 2025. Mình là tác giả thứ nhất trong nhóm 6 người.",
+    summary:
+      "Ứng dụng làm bằng AppSheet và Google Sheets. Sinh viên chỉ điểm danh được khi đứng trong bán kính 100 m quanh lớp và chụp ảnh ngay lúc đó.",
+    link: "https://doi.org/10.34238/tnu-jst.12429"
+  },
+  result: {
+    title: "Thời gian điểm danh một buổi",
+    max: 8,
+    rows: [
+      {label: "Trước đó", from: 6, to: 8},
+      {label: "Dùng ứng dụng", from: 1, to: 2}
+    ],
+    note: "Thử nghiệm một tháng với các lớp khoảng 30 sinh viên. Sai sót điểm danh giảm 75%."
   }
 };
 
-/* Greeting */
-const greeting = {
-  username: "MinhTan210905",
-  title: "Xin chào, mình là Bùi Minh Tân",
-  subTitle:
-    "AI EdTech Architect & Fullstack Developer. Mình đam mê sử dụng công nghệ Web (React, Node.js) và Trí tuệ Nhân tạo (Generative AI) để kiến tạo các nền tảng giáo dục thông minh, cá nhân hóa trải nghiệm học tập.",
-  resumeLink: "",
-  displayGreeting: true
-};
-
-/* Social Media Links */
-const socialMediaLinks = {
-  github: "https://github.com/MinhTan210905",
-  linkedin: "https://linkedin.com/in/tan-minh-lm10",
-  gmail: "tan210905@gmail.com",
-  display: true
-};
-
-/* Skills Section */
-const skillsSection = {
-  title: "What I do",
-  subTitle: "KẾT HỢP CÔNG NGHỆ THÔNG TIN VÀ SƯ PHẠM ĐỂ TẠO RA GIÁ TRỊ GIÁO DỤC",
-  skills: [
-    emoji(
-      "⚡ Xây dựng ứng dụng Fullstack Web với ReactJS, Node.js, Express và PHP CodeIgniter."
-    ),
-    emoji(
-      "⚡ Tích hợp Trí tuệ nhân tạo (Generative AI, LLMs, NLP) vào nền tảng EdTech (RAG, Gemini API)."
-    ),
-    emoji(
-      "⚡ Tối ưu hóa quy trình quản lý giáo dục thông qua các nền tảng Low-code/No-code (Mendix, AppSheet)."
-    )
-  ],
-  softwareSkills: [
+export const projects = {
+  title: "Dự án",
+  featured: [
     {
-      skillName: "Python",
-      fontAwesomeClassname: "fab fa-python"
+      name: "Khám phá TP.HCM",
+      note: "Đề tài NCKH mã số 328, 2025–2026",
+      desc: "Website giúp học sinh tiểu học tìm hiểu địa lí, lịch sử và văn hóa thành phố qua bài đọc, trò chơi và một chatbot dùng Gemini.",
+      tech: "React, Node.js, Express, MySQL, Gemini API",
+      link: "https://github.com/MinhTan210905/DISCOVER-HO-CHI-MINH-CITY",
+      columns: [
+        {
+          title: "Địa lí",
+          items: [
+            "Cuộc phiêu lưu của Táo Đỏ",
+            "Truy tìm ô chữ",
+            "Truy tìm bí ẩn tự nhiên",
+            "Quán ăn hạnh phúc"
+          ]
+        },
+        {title: "Lịch sử", items: ["Phân loại di tích", "Giải mã bí ẩn"]},
+        {
+          title: "Văn hóa",
+          items: [
+            "Đuổi hình bắt chữ",
+            "Tìm đúng làng, đoán đúng nghề",
+            "Dấu ấn lễ hội địa phương em"
+          ]
+        }
+      ],
+      figure: "9 trò chơi ôn tập, chia theo chủ đề"
     },
     {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
+      name: "BookSwap",
+      note: "Đồ án nhóm, môn Lập trình PHP, 2026",
+      desc: "Nơi sinh viên trong trường mua bán, trao đổi sách và tài liệu. Tin đăng và bình luận đi qua hai lớp lọc từ ngữ: so mẫu trước, Gemini đọc sau.",
+      tech: "PHP, CodeIgniter, MySQL, Gemini API",
+      link: "https://github.com/MinhTan210905/PHP_CodeIgniter_TradingDocument",
+      steps: [
+        "Người mua đặt sách và nhận mã QR hoặc OTP",
+        "Hai bên gặp nhau, người bán quét hoặc nhập mã",
+        "Đơn được xác nhận là đã giao"
+      ],
+      figure: "Cách xác nhận một lần giao sách"
     },
     {
-      skillName: "ReactJS",
-      fontAwesomeClassname: "fab fa-react"
+      name: "VoltRoute",
+      note: "Môn Trí tuệ nhân tạo, 2025",
+      desc: "Tìm đường cho ô tô điện bằng thuật toán A*, có tính mức pin, thời gian sạc, trạm thu phí và độ cao địa hình.",
+      tech: "Python, Streamlit, Folium, OSRM",
+      link: "https://github.com/MinhTan210905/VoltRoute",
+      list: [
+        "Đi nhanh nhất",
+        "Quãng đường ngắn nhất",
+        "Ít tiền sạc và phí đường nhất",
+        "Ít lần dừng sạc nhất"
+      ],
+      figure: "Bốn cách tối ưu lộ trình"
     },
     {
-      skillName: "Node.js",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "PHP",
-      fontAwesomeClassname: "fab fa-php"
-    },
-    {
-      skillName: "Database",
-      fontAwesomeClassname: "fas fa-database"
+      name: "Trợ lý Toán rời rạc",
+      note: "Môn Thực hành nghề nghiệp, 2026",
+      desc: "Chatbot giải đáp môn Toán rời rạc cho sinh viên Khoa CNTT, có nhớ các lượt hỏi trước trong cuộc trò chuyện.",
+      tech: "Python, Node.js, SQLite, OpenAI API",
+      link: "https://github.com/MinhTan210905/Discrete-Math-Chatbot",
+      steps: [
+        "Phân loại câu hỏi: lý thuyết, bài tập hay hỏi tiếp",
+        "Tìm đoạn kiến thức liên quan theo từ khóa và theo nghĩa",
+        "Viết câu trả lời theo kiểu gia sư"
+      ],
+      figure: "Đường đi của một câu hỏi"
     }
   ],
-  display: true
-};
-
-/* Education Section */
-const educationInfo = {
-  display: true,
-  schools: [
+  othersTitle: "Đồ án khác",
+  others: [
     {
-      schoolName: "Trường Đại học Sư phạm TP. Hồ Chí Minh (HCMUE)",
-      logo: "https://raw.githubusercontent.com/MinhTan210905/MinhTan210905.github.io/master/public/logo_truong.png",
-      subHeader: "Song ngành: Công nghệ Thông tin & Sư phạm Tin học",
-      duration: "2023 - Nay",
-      desc: "Tham gia NCKH cấp khoa. Áp dụng tư duy Creative Technologist để giải quyết bài toán"
+      name: "EduEnroll",
+      desc: "Quản lý tuyển sinh đại học với bốn phân hệ: Bộ, Sở, trường và thí sinh.",
+      tech: "Node.js, MySQL",
+      link: "https://github.com/MinhTan210905/EduEnroll"
+    },
+    {
+      name: "VisualGraph",
+      desc: "Vẽ đồ thị bằng chuột rồi xem từng bước chạy của Prim và Dijkstra.",
+      tech: "C#, WinForms",
+      link: "https://github.com/MinhTan210905/VisualGraph"
+    },
+    {
+      name: "BookVerse",
+      desc: "Quản lý nhà sách: kho, hóa đơn, công nợ và báo cáo doanh thu. Đồ án nhóm.",
+      tech: "C#, WinForms, SQL Server",
+      link: "https://github.com/MinhTan210905/BookVerse"
     }
   ]
 };
 
-/* Projects Section (mapped to bigProjects) */
-const bigProjects = {
-  title: "Dự án Nổi bật",
-  subtitle: "MỘT SỐ DỰ ÁN TIÊU BIỂU MÀ MÌNH ĐÃ VÀ ĐANG PHÁT TRIỂN",
-  projects: [
+export const skills = {
+  title: "Kỹ năng",
+  rows: [
     {
-      projectName: "Khám Phá TP.HCM (Thành phố em yêu)",
-      projectDesc:
-        "Website đa phương tiện tương tác hỗ trợ học sinh tiểu học (NCKH #328). Tích hợp chatbot AI thông minh. Công nghệ: ReactJS, Node.js, Express, MySQL, Gemini API",
-      footerLink: []
+      name: "Web",
+      items: "React, Node.js, Express, PHP CodeIgniter, MySQL",
+      used: "Khám phá TP.HCM, BookSwap, EduEnroll"
     },
     {
-      projectName: "No-code Attendance App",
-      projectDesc:
-        "Ứng dụng điểm danh lớp học. Đã xuất bản bài báo khoa học trên TNU Journal of Science and Technology. Công nghệ: AppSheet, Google Sheets",
-      footerLink: []
+      name: "AI và dữ liệu",
+      items:
+        "Python, Streamlit, Gemini API, OpenAI API, truy xuất kiến thức (RAG)",
+      used: "VoltRoute, Trợ lý Toán rời rạc"
     },
     {
-      projectName: "EV Routing System",
-      projectDesc:
-        "Hệ thống tìm đường trạm sạc xe điện tối ưu. Công nghệ: Python, Streamlit, A*/Dijkstra",
-      footerLink: []
+      name: "Ứng dụng máy tính",
+      items: "C#, WinForms, SQL Server",
+      used: "VisualGraph, BookVerse"
     },
     {
-      projectName: "Discrete Math Chatbot",
-      projectDesc:
-        "Chatbot AI (NLP) hỗ trợ sinh viên giải đáp kiến thức môn Toán rời rạc. Công nghệ: Python, NLP",
-      footerLink: []
+      name: "Low-code",
+      items: "Mendix, AppSheet",
+      used: "Ứng dụng điểm danh"
+    },
+    {
+      name: "Công cụ",
+      items: "Git, GitHub Actions, Figma, Trello, Vercel, Render",
+      used: "Khám phá TP.HCM, Trợ lý Toán rời rạc"
     }
-  ],
-  display: true
+  ]
 };
 
-/* Achievement Section (mapped to certifications) */
-const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
-  subtitle:
-    "Thành tích, chứng chỉ và những cột mốc đáng nhớ trong hành trình học tập.",
-  achievementsCards: [
+export const education = {
+  title: "Học vấn",
+  school: "Trường Đại học Sư phạm TP.\u00a0Hồ\u00a0Chí\u00a0Minh",
+  major: "Song ngành Công nghệ Thông tin và Sư phạm Tin học",
+  time: "2023 đến nay, đang học năm 4",
+  research: [
     {
-      title: "Mendix Rapid Developer Certification",
-      subtitle: "Mendix Academy",
-      image: "",
-      footerLink: []
+      name: "Ứng dụng No-code điểm danh ngoại khóa",
+      by: "Đề tài NCKH cấp Khoa CNTT, 2024–2025"
     },
     {
-      title: "Learning Microsoft 365 Copilot for Work (2024)",
-      subtitle: "LinkedIn Learning",
-      image: "",
-      footerLink: []
-    },
-    {
-      title: "Introduction to Large Language Models",
-      subtitle: "Google Cloud",
-      image: "",
-      footerLink: []
-    },
-    {
-      title: "Introduction to Generative AI",
-      subtitle: "Google Cloud",
-      image: "",
-      footerLink: []
+      name: "Website đa phương tiện Khám phá TP.HCM",
+      by: "Đề tài NCKH mã số 328, 2025–2026"
     }
-  ],
-  display: true
+  ]
 };
 
-/* Contact Section */
-const contactInfo = {
-  title: emoji("Contact Me ☎️"),
-  subtitle:
-    "Kết nối để cùng thảo luận về AI, EdTech và xây dựng các nền tảng giáo dục đột phá!",
-  number: "0394952938",
-  email_address: "tan210905@gmail.com"
-};
-
-const techStack = {
-  viewSkillBars: true,
-  experience: [
+export const certificates = {
+  title: "Chứng chỉ",
+  items: [
     {
-      Stack: "Frontend/Design",
-      progressPercentage: "90%"
+      name: "Supervised Machine Learning: Regression and Classification",
+      by: "DeepLearning.AI và Stanford Online, 2026"
     },
+    {name: "Mendix Rapid Developer", by: "Mendix Academy"},
+    {name: "Introduction to Generative AI", by: "Google Cloud"},
+    {name: "Introduction to Large Language Models", by: "Google Cloud"},
     {
-      Stack: "Backend",
-      progressPercentage: "70%"
-    },
-    {
-      Stack: "Programming",
-      progressPercentage: "60%"
+      name: "Learning Microsoft 365 Copilot for Work",
+      by: "LinkedIn Learning, 2024"
     }
-  ],
-  display: false
+  ]
 };
 
-const workExperiences = {
-  display: false,
-  experience: []
-};
-
-const openSource = {
-  showGithubProfile: "true",
-  display: false
-};
-
-const blogSection = {
-  display: false,
-  blogs: []
-};
-
-const talkSection = {
-  display: false,
-  talks: []
-};
-
-const podcastSection = {
-  display: false,
-  podcast: []
-};
-
-const resumeSection = {
-  display: false,
-  title: "Resume",
-  subtitle: "Feel free to download my resume"
-};
-
-const twitterDetails = {
-  userName: "twitter",
-  display: false
-};
-
-const isHireable = true;
-
-export {
-  seo,
-  illustration,
-  greeting,
-  socialMediaLinks,
-  splashScreen,
-  skillsSection,
-  educationInfo,
-  techStack,
-  workExperiences,
-  openSource,
-  bigProjects,
-  achievementSection,
-  blogSection,
-  talkSection,
-  podcastSection,
-  contactInfo,
-  twitterDetails,
-  isHireable,
-  resumeSection
+export const contact = {
+  title: "Liên hệ",
+  text: "Bạn muốn trao đổi về AI, EdTech hay hỏi thêm về một dự án ở trên thì cứ nhắn mình."
 };
