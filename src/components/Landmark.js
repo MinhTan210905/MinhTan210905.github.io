@@ -50,7 +50,7 @@ export default function Landmark() {
         <stop offset="0" stopColor="#ff4a3a" stopOpacity="0.42" />
         <stop offset="1" stopColor="#ff4a3a" stopOpacity="0" />
       </radialGradient>
-      <ellipse cx="928" cy="68" rx="76" ry="82" fill="url(#landmark-glow)" />
+      <ellipse cx="928" cy="75" rx="74" ry="75" fill="url(#landmark-glow)" />
       <path className="landmark-body" d={body} />
       <path className="landmark-strips" d={strips} />
       <path className="landmark-crown" d={crown} />
