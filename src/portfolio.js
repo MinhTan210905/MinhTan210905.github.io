@@ -5,7 +5,7 @@ export const profile = {
   name: "Bùi Minh Tân",
   role: "Sinh viên năm 4, song ngành Công nghệ Thông tin và Sư phạm Tin học, Trường Đại học Sư phạm TP.HCM.",
   intro:
-    "Mình làm web và ứng dụng AI cho việc dạy và học. Gần đây nhất là website Khám phá TP.HCM cho học sinh tiểu học và BookSwap, nơi sinh viên trong trường trao đổi sách.",
+    "Mình làm web và ứng dụng AI cho việc dạy và học. Gần đây mình làm BookSwap, nơi sinh viên trong trường trao đổi sách, và hỗ trợ Khoa Giáo dục Tiểu học làm website Khám phá TP.HCM cho học sinh lớp 4.",
   email: "tan210905@gmail.com",
   phone: "0394952938",
   github: "https://github.com/MinhTan210905",
@@ -43,8 +43,8 @@ export const projects = {
   featured: [
     {
       name: "Khám phá TP.HCM",
-      note: "Đề tài NCKH mã số 328, 2025–2026",
-      desc: "Website giúp học sinh tiểu học tìm hiểu địa lí, lịch sử và văn hóa thành phố qua bài đọc, trò chơi và một chatbot dùng Gemini.",
+      note: "Hỗ trợ đề tài NCKH của Khoa Giáo dục Tiểu học, 2025–2026",
+      desc: "Website giúp học sinh lớp 4 tìm hiểu địa lí, lịch sử và văn hóa thành phố qua bài đọc, trò chơi và một chatbot dùng Gemini. Mình hỗ trợ phần thiết kế prototype và làm web.",
       tech: "React, Node.js, Express, MySQL, Gemini API",
       link: "https://github.com/MinhTan210905/DISCOVER-HO-CHI-MINH-CITY",
       columns: [
@@ -177,7 +177,7 @@ export const education = {
     },
     {
       name: "Website đa phương tiện Khám phá TP.HCM",
-      by: "Đề tài NCKH mã số 328, 2025–2026"
+      by: "Hỗ trợ đề tài NCKH cấp Khoa, mã số 328, của Khoa Giáo dục Tiểu học, 2025–2026"
     }
   ]
 };
