@@ -313,7 +313,7 @@ figcaption {
 .skyline {
   display: block;
   width: 100%;
-  height: clamp(130px, 18vw, 300px);
+  height: clamp(130px, 18.06vw, 460px);
 }
 .sun {
   fill: var(--sun);
@@ -337,6 +337,20 @@ figcaption {
 }
 .openings {
   fill: var(--band-mark);
+}
+
+/* Cờ giữ đúng màu đỏ và vàng ở cả hai nền */
+.flag-pole {
+  fill: none;
+  stroke: var(--soft);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+.flag {
+  fill: #da251d;
+}
+.flag-star {
+  fill: #ffff00;
 }
 
 /* Ghe chạy ngang sông, đi hết chiều rộng hình trong 75 giây */
