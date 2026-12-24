@@ -2,10 +2,11 @@ import React from "react";
 import {cities, slow, fast} from "../data/stations";
 import {hoangSa, truongSa, islands} from "../data/islands";
 
-// Chỗ đặt tên thành phố, tính từ chấm của thành phố đó ra phía biển.
+// Chỗ đặt tên thành phố, tính từ chấm của thành phố đó. Số âm là tên nằm bên
+// trái: Đà Nẵng để phía đất liền cho khỏi chen với Hoàng Sa.
 const labelOffset = {
   "Hà Nội": [104, 116],
-  "Đà Nẵng": [34, -34],
+  "Đà Nẵng": [-76, 30],
   "TP.HCM": [66, 66]
 };
 
@@ -45,7 +46,11 @@ export default function StationPlot() {
         return (
           <g key={name} className="city">
             <line x1={x} y1={y} x2={x + dx} y2={y + dy} />
-            <text x={x + dx + 6} y={y + dy + 8}>
+            <text
+              x={x + dx + (dx < 0 ? -6 : 6)}
+              y={y + dy + 8}
+              textAnchor={dx < 0 ? "end" : "start"}
+            >
               {name}
             </text>
           </g>
