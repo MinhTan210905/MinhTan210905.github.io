@@ -1,5 +1,6 @@
 import React from "react";
 import {research} from "../portfolio";
+import Wave from "./Wave";
 
 export default function Research() {
   const {paper, result} = research;
@@ -32,6 +33,7 @@ export default function Research() {
           <p>{result.note}</p>
         </figure>
       </div>
+      <Wave />
     </section>
   );
 }

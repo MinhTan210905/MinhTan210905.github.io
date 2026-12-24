@@ -1,5 +1,6 @@
 import React from "react";
 import {education, certificates} from "../portfolio";
+import Wave from "./Wave";
 
 function Entries({items}) {
   return (
@@ -30,6 +31,7 @@ export default function Education() {
           <Entries items={certificates.items} />
         </div>
       </div>
+      <Wave />
     </section>
   );
 }

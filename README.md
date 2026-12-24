@@ -14,7 +14,7 @@ Mình là sinh viên năm 4 song ngành **Công nghệ Thông tin** và **Sư ph
 | Toạ độ các điểm sạc vẽ ở đầu trang, lấy từ dự án [VoltRoute](https://github.com/MinhTan210905/VoltRoute) | `src/data/stations.js` |
 | Tiêu đề tab, mô tả và ảnh khi chia sẻ link | `public/index.html`, `public/og.png` |
 
-Màu của trang nằm ở đầu file `src/styles.css`, chia thành hai bộ: nền sáng theo vở ô ly, nền tối theo bảng xanh.
+Màu của trang nằm ở đầu file `src/styles.css`, chia thành hai bộ: nền sáng là Sài Gòn buổi sớm, nền tối là Sài Gòn về đêm trên màu bảng xanh. Hình thành phố nằm trong `src/components/Skyline.js`.
 
 ## Chạy trên máy
 

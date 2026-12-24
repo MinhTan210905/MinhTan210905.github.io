@@ -14,7 +14,7 @@ export const profile = {
 
 export const plot = {
   caption: (total, total150) =>
-    `${total} điểm sạc xe điện trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} điểm có công suất từ 150 kW.`
+    `Hình chấm là ${total} điểm sạc xe điện trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} điểm có công suất từ 150 kW.`
 };
 
 export const research = {

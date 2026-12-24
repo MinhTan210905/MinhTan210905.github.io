@@ -1,6 +1,10 @@
 import React from "react";
-import {profile} from "../portfolio";
+import {profile, plot} from "../portfolio";
+import {total, total150} from "../data/stations";
 import StationPlot from "./StationPlot";
+import Skyline from "./Skyline";
+
+const format = number => number.toLocaleString("vi-VN");
 
 export default function Hero() {
   return (
@@ -16,8 +20,12 @@ export default function Hero() {
           <a href={profile.github}>GitHub</a>
           <a href={profile.linkedin}>LinkedIn</a>
         </p>
+        <p className="plot-note">
+          {plot.caption(format(total), format(total150))}
+        </p>
         <StationPlot />
       </div>
+      <Skyline />
     </section>
   );
 }
