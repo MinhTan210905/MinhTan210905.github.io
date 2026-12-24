@@ -15,7 +15,7 @@ export const profile = {
 
 export const plot = {
   caption: (total, total150) =>
-    `Hình chấm là ${total} trạm sạc xe điện công cộng đang hoạt động trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} trạm có ghi công suất từ 150 kW. Ngôi sao là đảo chưa có trạm sạc.`
+    `Hình chấm là ${total} trạm sạc xe điện công cộng đang hoạt động trong dữ liệu của VoltRoute, đồ án tìm đường của nhóm mình. Chấm to là ${total150} trạm có ghi công suất từ 150 kW. Ngôi sao là đảo chưa có trạm sạc.`
 };
 
 export const research = {
@@ -180,7 +180,7 @@ export const projects = {
     },
     {
       name: "VoltRoute",
-      note: "Môn Trí tuệ nhân tạo (Artificial Intelligence), 2025",
+      note: "Đồ án nhóm, môn Trí tuệ nhân tạo (Artificial Intelligence), 2025",
       desc: "Tìm đường cho ô tô điện bằng thuật toán A*, có tính mức pin, thời gian sạc, trạm thu phí và độ cao địa hình. Xe đi tới khi pin còn khoảng 40% mới tìm trạm sạc ở đoạn kế tiếp. Nhập được địa chỉ bất kỳ và mở lộ trình trong Google Maps.",
       tech: "Python, Streamlit, MapLibre, Valhalla, Vercel",
       links: [
