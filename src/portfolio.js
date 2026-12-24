@@ -44,7 +44,7 @@ export const projects = {
   featured: [
     {
       name: "Trợ lý Toán rời rạc",
-      note: "Môn Xử lý ngôn ngữ tự nhiên (NLP), 2026",
+      note: "Môn Xử lý ngôn ngữ tự nhiên (Natural Language Processing, NLP), 2026",
       desc: "Chatbot giải đáp môn Toán rời rạc bằng mô hình Transformer huấn luyện từ đầu, không dựa vào mô hình có sẵn. Nhóm mình làm bản nhỏ trước, sau đó mình làm thêm bản 87 triệu tham số.",
       tech: "Python, PyTorch, FastAPI, Google Colab",
       links: [
@@ -74,7 +74,7 @@ export const projects = {
     },
     {
       name: "Lọc bình luận độc hại",
-      note: "Môn Khai thác dữ liệu văn bản, 2026",
+      note: "Môn Khai thác dữ liệu văn bản (Text Mining), 2026",
       desc: "Nhận ra bình luận xúc phạm và thù ghét bằng tiếng Việt trên mạng xã hội và livestream, kể cả kiểu viết của Gen Z. Ban đầu nhóm mình đánh dấu từng từ, sau đổi sang xét cả câu.",
       tech: "Python, PyTorch, Transformers, PhoBERT, Google Colab",
       links: [
@@ -145,7 +145,7 @@ export const projects = {
     },
     {
       name: "BookSwap",
-      note: "Đồ án nhóm, môn Lập trình PHP, 2026",
+      note: "Đồ án nhóm, môn Lập trình PHP (PHP Programming), 2026",
       desc: "Nơi sinh viên trong trường mua bán, trao đổi sách và tài liệu. Tin đăng và bình luận đi qua hai lớp lọc từ ngữ: so mẫu trước, Gemini đọc sau.",
       tech: "PHP, CodeIgniter, MySQL, Gemini API",
       link: "https://github.com/MinhTan210905/PHP_CodeIgniter_TradingDocument",
@@ -158,7 +158,7 @@ export const projects = {
     },
     {
       name: "LeafScan",
-      note: "Đồ án nhóm, môn Học máy và Xử lý ảnh số, 2025",
+      note: "Đồ án nhóm, môn Học máy (Machine Learning) và Xử lý ảnh số (Digital Image Processing), 2025",
       desc: "Nhận ra 12 bệnh trên lá ớt chuông, khoai tây và cà chua từ một tấm ảnh. Mô hình CNN huấn luyện từ đầu, đúng 94,85% trên 2.076 ảnh kiểm tra chụp từng lá trên nền trơn.",
       tech: "Python, TensorFlow, OpenCV, Flask, Vercel",
       links: [
@@ -180,7 +180,7 @@ export const projects = {
     },
     {
       name: "VoltRoute",
-      note: "Môn Trí tuệ nhân tạo, 2025",
+      note: "Môn Trí tuệ nhân tạo (Artificial Intelligence), 2025",
       desc: "Tìm đường cho ô tô điện bằng thuật toán A*, có tính mức pin, thời gian sạc, trạm thu phí và độ cao địa hình. Xe đi tới khi pin còn khoảng 40% mới tìm trạm sạc ở đoạn kế tiếp. Nhập được địa chỉ bất kỳ và mở lộ trình trong Google Maps.",
       tech: "Python, Streamlit, MapLibre, Valhalla, Vercel",
       links: [
