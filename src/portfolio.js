@@ -5,11 +5,12 @@ export const profile = {
   name: "Bùi Minh Tân",
   role: "Sinh viên năm 4, song ngành Công nghệ Thông tin và Sư phạm Tin học, Trường Đại học Sư phạm TP.HCM.",
   intro:
-    "Mình làm web và ứng dụng AI cho việc dạy và học. Gần đây mình làm BookSwap, nơi sinh viên trong trường trao đổi sách, và hỗ trợ Khoa Giáo dục Tiểu học làm website Khám phá TP.HCM cho học sinh lớp 4.",
+    "Mình làm web và ứng dụng AI, phần nhiều cho việc dạy và học. Mình đã làm mô hình hỏi đáp Toán rời rạc và bộ lọc bình luận độc hại tiếng Việt, tham gia hai đề tài nghiên cứu khoa học, làm vài trang web và một ứng dụng tìm đường cho xe điện.",
   email: "tan210905@gmail.com",
   phone: "0394952938",
   github: "https://github.com/MinhTan210905",
-  linkedin: "https://linkedin.com/in/tan-minh-lm10"
+  linkedin: "https://linkedin.com/in/tan-minh-lm10",
+  huggingface: "https://huggingface.co/Minhtan210905"
 };
 
 export const plot = {
@@ -34,13 +35,84 @@ export const research = {
       {label: "Trước đó", from: 6, to: 8},
       {label: "Dùng ứng dụng", from: 1, to: 2}
     ],
-    note: "Thử nghiệm một tháng với các lớp khoảng 30 sinh viên. Sai sót điểm danh giảm 75%."
+    note: "Thử nghiệm một tháng với các lớp khoảng 30 sinh viên. Lỗi điểm danh trung bình giảm từ 4 xuống còn 1."
   }
 };
 
 export const projects = {
   title: "Dự án",
   featured: [
+    {
+      name: "Trợ lý Toán rời rạc",
+      note: "Môn Xử lý ngôn ngữ tự nhiên (NLP), 2026",
+      desc: "Chatbot giải đáp môn Toán rời rạc bằng mô hình Transformer huấn luyện từ đầu, không dựa vào mô hình có sẵn. Nhóm mình làm bản nhỏ trước, sau đó mình làm thêm bản 87 triệu tham số.",
+      tech: "Python, PyTorch, FastAPI, Google Colab, OpenAI API",
+      links: [
+        {
+          text: "Mô hình 87M trên Hugging Face",
+          link: "https://huggingface.co/Minhtan210905/Toan-Roi-Rac-87M"
+        },
+        {
+          text: "Mã nguồn bản dùng API",
+          link: "https://github.com/MinhTan210905/Discrete-Math-Chatbot"
+        }
+      ],
+      columns: [
+        {
+          title: "87 triệu tham số",
+          items: [
+            "Bản mình làm riêng",
+            "Transformer 12 lớp, huấn luyện trên Google Colab"
+          ]
+        },
+        {
+          title: "3,7 triệu tham số",
+          items: ["Bản làm chung với nhóm", "Học từ 5.660 mẫu hỏi đáp"]
+        },
+        {
+          title: "Dùng OpenAI API",
+          items: [
+            "Bản cho môn Thực hành nghề nghiệp",
+            "Tìm kiến thức liên quan rồi mới trả lời"
+          ]
+        }
+      ],
+      figure: "Ba bản của chatbot, hai bản đầu báo cáo ở môn NLP"
+    },
+    {
+      name: "Lọc bình luận độc hại",
+      note: "Môn Khai thác dữ liệu văn bản, 2026",
+      desc: "Nhận ra bình luận xúc phạm và thù ghét bằng tiếng Việt trên mạng xã hội và livestream, kể cả kiểu viết của Gen Z. Ban đầu nhóm mình đánh dấu từng từ, sau đổi sang xét cả câu.",
+      tech: "Python, PyTorch, Transformers, PhoBERT, Google Colab",
+      links: [
+        {
+          text: "Mô hình xét cả câu",
+          link: "https://huggingface.co/Minhtan210905/phobert-toxic-genz-v2"
+        },
+        {
+          text: "Mô hình đánh dấu từng từ",
+          link: "https://huggingface.co/Minhtan210905/PhoBERT-BIO-Sequence-Labeling"
+        }
+      ],
+      columns: [
+        {
+          title: "Cách 1: đánh dấu từng từ",
+          items: [
+            "Khoảng 53.000 câu, mở rộng từ bộ ViHOS",
+            "Chỉ ra đoạn độc hại nằm ở đâu trong câu"
+          ]
+        },
+        {
+          title: "Cách 2: xét cả câu",
+          items: [
+            "42.000 dòng bình luận và chat livestream",
+            "Ba nhãn: bình thường, xúc phạm, thù ghét",
+            "Đúng 93,62%, macro F1 85,91%"
+          ]
+        }
+      ],
+      figure: "Hai cách đã làm"
+    },
     {
       name: "Khám phá TP.HCM",
       note: "Hỗ trợ đề tài NCKH của Khoa Giáo dục Tiểu học, 2025–2026",
@@ -95,19 +167,6 @@ export const projects = {
         "Ít lần dừng sạc nhất"
       ],
       figure: "Bốn cách tối ưu lộ trình"
-    },
-    {
-      name: "Trợ lý Toán rời rạc",
-      note: "Môn Thực hành nghề nghiệp, 2026",
-      desc: "Chatbot giải đáp môn Toán rời rạc cho sinh viên Khoa CNTT, có nhớ các lượt hỏi trước trong cuộc trò chuyện.",
-      tech: "Python, Node.js, SQLite, OpenAI API",
-      link: "https://github.com/MinhTan210905/Discrete-Math-Chatbot",
-      steps: [
-        "Phân loại câu hỏi: lý thuyết, bài tập hay hỏi tiếp",
-        "Tìm đoạn kiến thức liên quan theo từ khóa và theo nghĩa",
-        "Viết câu trả lời theo kiểu gia sư"
-      ],
-      figure: "Đường đi của một câu hỏi"
     }
   ],
   othersTitle: "Đồ án khác",
@@ -144,8 +203,8 @@ export const skills = {
     {
       name: "AI và dữ liệu",
       items:
-        "Python, Streamlit, Gemini API, OpenAI API, truy xuất kiến thức (RAG)",
-      used: "VoltRoute, Trợ lý Toán rời rạc"
+        "Python, PyTorch, Transformers, Streamlit, Gemini API, OpenAI API, truy xuất kiến thức (RAG)",
+      used: "Trợ lý Toán rời rạc, Lọc bình luận độc hại, VoltRoute"
     },
     {
       name: "Ứng dụng máy tính",
@@ -159,7 +218,8 @@ export const skills = {
     },
     {
       name: "Công cụ",
-      items: "Git, GitHub Actions, Figma, Trello, Vercel, Render",
+      items:
+        "Git, GitHub Actions, Google Colab, Hugging Face, Figma, Trello, Vercel, Render",
       used: "Khám phá TP.HCM, Trợ lý Toán rời rạc"
     }
   ]
@@ -173,7 +233,7 @@ export const education = {
   research: [
     {
       name: "Ứng dụng No-code điểm danh ngoại khóa",
-      by: "Đề tài NCKH cấp Khoa CNTT, 2024–2025"
+      by: "Đề tài NCKH số 14, cấp Khoa CNTT, 2024–2025"
     },
     {
       name: "Website đa phương tiện Khám phá TP.HCM",
@@ -189,13 +249,7 @@ export const certificates = {
       name: "Supervised Machine Learning: Regression and Classification",
       by: "DeepLearning.AI và Stanford Online, 2026"
     },
-    {name: "Mendix Rapid Developer", by: "Mendix Academy"},
-    {name: "Introduction to Generative AI", by: "Google Cloud"},
-    {name: "Introduction to Large Language Models", by: "Google Cloud"},
-    {
-      name: "Learning Microsoft 365 Copilot for Work",
-      by: "LinkedIn Learning, 2024"
-    }
+    {name: "Mendix Rapid Developer", by: "Mendix Academy"}
   ]
 };
 

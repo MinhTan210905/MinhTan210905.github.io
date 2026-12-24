@@ -2,6 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom";
 import {act} from "react-dom/test-utils";
 import App from "./App";
+import {linksOf} from "./components/Projects";
 import {profile, projects} from "./portfolio";
 
 let root;
@@ -23,8 +24,8 @@ afterEach(() => {
 
 it("hiện tên và đủ các dự án", () => {
   expect(root.querySelector("h1").textContent).toBe(profile.name);
-  [...projects.featured, ...projects.others].forEach(project => {
-    expect(root.querySelector(`a[href="${project.link}"]`)).not.toBeNull();
+  [...projects.featured, ...projects.others].flatMap(linksOf).forEach(item => {
+    expect(root.querySelector(`a[href="${item.link}"]`)).not.toBeNull();
   });
 });
 

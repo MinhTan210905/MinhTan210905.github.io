@@ -38,6 +38,10 @@ function Figure({project}) {
   );
 }
 
+// Dự án có một link thì chỉ cần ghi link, có nhiều link thì ghi links.
+export const linksOf = ({name, link, links}) =>
+  links || [{text: `Mã nguồn ${name}`, link}];
+
 export default function Projects() {
   return (
     <section className="projects" id="du-an">
@@ -50,7 +54,13 @@ export default function Projects() {
               <h3>{project.name}</h3>
               <p>{project.desc}</p>
               <p className="tech">{project.tech}</p>
-              <a href={project.link}>Mã nguồn {project.name}</a>
+              <p className="links">
+                {linksOf(project).map(({text, link}) => (
+                  <a href={link} key={link}>
+                    {text}
+                  </a>
+                ))}
+              </p>
             </div>
             <Figure project={project} />
           </article>

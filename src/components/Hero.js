@@ -18,6 +18,7 @@ export default function Hero() {
             Xem dự án
           </a>
           <a href={profile.github}>GitHub</a>
+          <a href={profile.huggingface}>Hugging Face</a>
           <a href={profile.linkedin}>LinkedIn</a>
         </p>
         <p className="plot-note">

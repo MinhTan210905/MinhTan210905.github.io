@@ -16,6 +16,7 @@ export default function Contact() {
           <p className="links">
             <a href={`tel:${profile.phone}`}>{profile.phone}</a>
             <a href={profile.github}>GitHub</a>
+            <a href={profile.huggingface}>Hugging Face</a>
             <a href={profile.linkedin}>LinkedIn</a>
           </p>
         </div>
