@@ -211,6 +211,7 @@ figcaption {
   margin-left: auto;
 }
 .top button {
+  flex: none;
   min-height: 44px;
   padding: 0 14px;
   border: 1px solid var(--rule);
@@ -669,21 +670,12 @@ footer a:hover {
   }
 }
 
-@media (max-width: 640px) {
-  body {
-    font-size: 16px;
-  }
-  h2 {
-    font-size: 36px;
-  }
-  .wrap {
-    padding-left: 18px;
-    padding-right: 18px;
-  }
+/* Thanh trên cùng chia hai hàng khi không đủ chỗ cho menu và hai nút */
+@media (max-width: 860px) {
   .top {
     flex-wrap: wrap;
     gap: 0 16px;
-    padding: 6px 18px;
+    padding: 6px 24px;
   }
   .top nav {
     order: 3;
@@ -702,8 +694,26 @@ footer a:hover {
   #language {
     margin-left: auto;
   }
+  #theme {
+    margin-left: -4px;
+  }
   html {
     scroll-padding-top: 104px;
+  }
+}
+@media (max-width: 640px) {
+  .top {
+    padding: 6px 18px;
+  }
+  body {
+    font-size: 16px;
+  }
+  h2 {
+    font-size: 36px;
+  }
+  .wrap {
+    padding-left: 18px;
+    padding-right: 18px;
   }
   .hero .wrap {
     grid-template-columns: minmax(0, 1fr);

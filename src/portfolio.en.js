@@ -97,7 +97,7 @@ export const projects = {
     {
       name: "Toxic Comment Filter",
       note: "Text Mining course, 2026",
-      desc: "Finds offensive and hateful Vietnamese comments on social media and livestreams, including Gen Z spelling. My team first labelled each word, then switched to judging the whole sentence.",
+      desc: "Finds offensive and hateful Vietnamese comments on social media and livestreams, including Gen Z spelling. My team first labeled each word, then switched to judging the whole sentence.",
       tech: "Python, PyTorch, Transformers, PhoBERT, Google Colab",
       links: [
         {
@@ -181,7 +181,7 @@ export const projects = {
     {
       name: "LeafScan",
       note: "Team project, Machine Learning and Digital Image Processing courses, 2025",
-      desc: "Recognises 12 diseases on bell pepper, potato and tomato leaves from one photo. The CNN was trained from scratch and is 94.85% accurate on 2,076 test photos of single leaves on a plain background.",
+      desc: "Recognizes 12 diseases on bell pepper, potato and tomato leaves from one photo. The CNN was trained from scratch and is 94.85% accurate on 2,076 test photos of single leaves on a plain background.",
       tech: "Python, TensorFlow, OpenCV, Flask, Vercel",
       links: [
         {
@@ -194,7 +194,7 @@ export const projects = {
         }
       ],
       steps: [
-        "Separate the leaf from the background by colour",
+        "Separate the leaf from the background by color",
         "Raise the contrast so the spots stand out",
         "The CNN picks the closest disease and says when it is unsure"
       ],
@@ -240,7 +240,7 @@ export const projects = {
     },
     {
       name: "BookVerse",
-      desc: "Bookshop management: stock, invoices, debts and sales reports. Team project.",
+      desc: "Bookstore management: stock, invoices, debts and sales reports. Team project.",
       tech: "C#, WinForms, SQL Server",
       link: "https://github.com/MinhTan210905/BookVerse"
     }
