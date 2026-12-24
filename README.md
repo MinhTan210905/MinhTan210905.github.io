@@ -29,9 +29,8 @@ Chạy kiểm thử bằng `npm test`, định dạng lại code bằng `npm run
 
 ## Đưa lên mạng
 
-Mỗi lần push lên nhánh `master`, GitHub Actions chạy `.github/workflows/deploy.yml` để build rồi đưa kết quả sang nhánh `gh-pages`. GitHub Pages lấy trang từ nhánh đó.
+Mỗi lần push lên nhánh `master`, GitHub Actions chạy `.github/workflows/deploy.yml` để kiểm định dạng, chạy kiểm thử, build rồi đưa kết quả sang nhánh `gh-pages`. GitHub Pages lấy trang từ nhánh đó.
 
 ## Ghi công
 
-- Trang bắt đầu từ mẫu [developerFolio](https://github.com/saadpasta/developerFolio) của Saad Pasta, giấy phép GPL-3.0.
 - Phông chữ Phudu và Be Vietnam Pro, giấy phép SIL Open Font License, nằm trong `src/fonts/`.

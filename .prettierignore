@@ -1,7 +1,2 @@
-src/serviceWorker.js
+build
 package-lock.json
-src/assets/lottie
-build/
-node_modules/
-
-

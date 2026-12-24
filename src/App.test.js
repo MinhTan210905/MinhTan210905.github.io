@@ -8,7 +8,7 @@ let root;
 
 beforeEach(() => {
   window.localStorage.clear();
-  window.matchMedia = () => ({matches: false});
+  document.documentElement.dataset.theme = "light";
   root = document.createElement("div");
   document.body.appendChild(root);
   act(() => {
