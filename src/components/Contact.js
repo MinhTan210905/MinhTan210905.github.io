@@ -1,7 +1,9 @@
 import React from "react";
-import {profile, contact} from "../portfolio";
+import {useContent} from "../language";
 
 export default function Contact() {
+  const {profile, contact} = useContent();
+
   return (
     <footer id="lien-he">
       <div className="wrap">

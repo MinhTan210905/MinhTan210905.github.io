@@ -1,8 +1,9 @@
 import React from "react";
-import {research} from "../portfolio";
+import {useContent} from "../language";
 import Wave from "./Wave";
 
 export default function Research() {
+  const {ui, research} = useContent();
   const {paper, result} = research;
   const percent = minutes => `${(minutes / result.max) * 100}%`;
   return (
@@ -14,7 +15,7 @@ export default function Research() {
           <p>{paper.summary}</p>
           <p className="source">{paper.source}</p>
           <a className="button" href={paper.link}>
-            Đọc bài báo
+            {ui.readPaper}
           </a>
         </div>
         <figure className="bars">
@@ -23,7 +24,7 @@ export default function Research() {
             <div className="bar" key={row.label}>
               <span>{row.label}</span>
               <b>
-                {row.from}–{row.to} phút
+                {row.from}–{row.to} {ui.minutes}
               </b>
               <div className="track">
                 <i style={{width: percent(row.to)}} />

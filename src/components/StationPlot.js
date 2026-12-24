@@ -1,4 +1,5 @@
 import React from "react";
+import {useContent} from "../language";
 import {cities, slow, fast} from "../data/stations";
 import {hoangSa, truongSa, islands} from "../data/islands";
 
@@ -26,12 +27,14 @@ const group = list =>
   list.map(({x, y}, i) => star(x, y, i === 0 ? 17 : 9)).join("");
 
 export default function StationPlot() {
+  const {plot} = useContent();
+
   return (
     <svg
       className="plot"
       viewBox="0 0 836 1064"
       role="img"
-      aria-label="Các điểm sạc xe điện từ Bắc vào Nam và các đảo của Việt Nam, có Hoàng Sa và Trường Sa, vẽ theo toạ độ"
+      aria-label={plot.label}
     >
       <path className="slow" d={slow} />
       <path className="fast" d={fast} />
@@ -51,7 +54,7 @@ export default function StationPlot() {
               y={y + dy + 8}
               textAnchor={dx < 0 ? "end" : "start"}
             >
-              {name}
+              {plot.cityNames[name] || name}
             </text>
           </g>
         );

@@ -210,7 +210,7 @@ figcaption {
   gap: 24px;
   margin-left: auto;
 }
-#theme {
+.top button {
   min-height: 44px;
   padding: 0 14px;
   border: 1px solid var(--rule);
@@ -221,8 +221,11 @@ figcaption {
   cursor: pointer;
   white-space: nowrap;
 }
-#theme:hover {
+.top button:hover {
   border-color: var(--red);
+}
+#theme {
+  margin-left: -12px;
 }
 
 /* Mở đầu: bầu trời và đường chân trời thành phố */
@@ -693,9 +696,11 @@ footer a:hover {
     padding: 8px 0;
     font-size: 14px;
   }
-  #theme {
-    margin-left: auto;
+  .top button {
     min-height: 40px;
+  }
+  #language {
+    margin-left: auto;
   }
   html {
     scroll-padding-top: 104px;

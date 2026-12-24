@@ -1,11 +1,11 @@
 import React from "react";
-import {projects} from "../portfolio";
+import {useContent} from "../language";
 
 function Figure({project}) {
   const {columns, steps, list, figure} = project;
   return (
     <figure>
-      <figcaption>{figure}</figcaption>
+      {figure && <figcaption>{figure}</figcaption>}
       {columns && (
         <div className="columns">
           {columns.map(column => (
@@ -39,10 +39,12 @@ function Figure({project}) {
 }
 
 // Dự án có một link thì chỉ cần ghi link, có nhiều link thì ghi links.
-export const linksOf = ({name, link, links}) =>
-  links || [{text: `Mã nguồn ${name}`, link}];
+export const linksOf = ({name, link, links}, ui) =>
+  links || [{text: ui.sourceCode(name), link}];
 
 export default function Projects() {
+  const {ui, projects} = useContent();
+
   return (
     <section className="projects" id="du-an">
       <div className="wrap">
@@ -55,7 +57,7 @@ export default function Projects() {
               <p>{project.desc}</p>
               <p className="tech">{project.tech}</p>
               <p className="links">
-                {linksOf(project).map(({text, link}) => (
+                {linksOf(project, ui).map(({text, link}) => (
                   <a href={link} key={link}>
                     {text}
                   </a>

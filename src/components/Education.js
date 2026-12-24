@@ -1,5 +1,5 @@
 import React from "react";
-import {education, certificates} from "../portfolio";
+import {useContent} from "../language";
 import Wave from "./Wave";
 
 function Entries({items}) {
@@ -16,6 +16,8 @@ function Entries({items}) {
 }
 
 export default function Education() {
+  const {education, certificates} = useContent();
+
   return (
     <section className="education" id="hoc-van">
       <div className="wrap">

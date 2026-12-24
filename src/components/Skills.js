@@ -1,7 +1,9 @@
 import React from "react";
-import {skills} from "../portfolio";
+import {useContent} from "../language";
 
 export default function Skills() {
+  const {ui, skills} = useContent();
+
   return (
     <section className="skills" id="ky-nang">
       <div className="wrap">
@@ -11,7 +13,9 @@ export default function Skills() {
             <div key={row.name}>
               <dt>{row.name}</dt>
               <dd>{row.items}</dd>
-              <dd className="used">Đã dùng trong: {row.used}</dd>
+              <dd className="used">
+                {ui.usedIn}: {row.used}
+              </dd>
             </div>
           ))}
         </dl>

@@ -3,12 +3,31 @@ import ReactDOM from "react-dom";
 import {act} from "react-dom/test-utils";
 import App from "./App";
 import {linksOf} from "./components/Projects";
-import {profile, projects} from "./portfolio";
+import * as vi from "./portfolio";
+import * as en from "./portfolio.en";
 
 let root;
 
+const linksIn = ({ui, projects}) =>
+  [...projects.featured, ...projects.others]
+    .flatMap(project => linksOf(project, ui))
+    .map(item => item.link);
+
+// Chỉ giữ tên các mục, bỏ chữ, để so hai bản có thiếu mục nào không.
+function shape(value) {
+  if (Array.isArray(value)) return value.map(shape);
+  if (value === null || typeof value !== "object") return typeof value;
+  return Object.fromEntries(
+    Object.keys(value)
+      .filter(key => key !== "cityNames")
+      .sort()
+      .map(key => [key, shape(value[key])])
+  );
+}
+
 beforeEach(() => {
   window.localStorage.clear();
+  window.localStorage.setItem("language", "vi");
   document.documentElement.dataset.theme = "light";
   root = document.createElement("div");
   document.body.appendChild(root);
@@ -23,10 +42,26 @@ afterEach(() => {
 });
 
 it("hiện tên và đủ các dự án", () => {
-  expect(root.querySelector("h1").textContent).toBe(profile.name);
-  [...projects.featured, ...projects.others].flatMap(linksOf).forEach(item => {
-    expect(root.querySelector(`a[href="${item.link}"]`)).not.toBeNull();
+  expect(root.querySelector("h1").textContent).toBe(vi.profile.name);
+  linksIn(vi).forEach(link => {
+    expect(root.querySelector(`a[href="${link}"]`)).not.toBeNull();
   });
+});
+
+it("bản tiếng Anh có đủ mục và đúng các link như bản tiếng Việt", () => {
+  expect(shape(en)).toEqual(shape(vi));
+  expect(linksIn(en)).toEqual(linksIn(vi));
+});
+
+it("nút đổi ngôn ngữ chuyển cả trang và nhớ lựa chọn", () => {
+  const button = root.querySelector("#language");
+  act(() => {
+    button.dispatchEvent(new MouseEvent("click", {bubbles: true}));
+  });
+  expect(document.documentElement.lang).toBe("en");
+  expect(document.title).toBe(en.ui.pageTitle);
+  expect(root.querySelector("#du-an h2").textContent).toBe(en.projects.title);
+  expect(window.localStorage.getItem("language")).toBe("en");
 });
 
 it("mỗi mục trên thanh menu dẫn tới một phần có thật", () => {

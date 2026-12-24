@@ -8,7 +8,8 @@ Mình là sinh viên năm 4 song ngành **Công nghệ Thông tin** và **Sư ph
 
 | Chỗ cần sửa | File |
 | :--- | :--- |
-| Toàn bộ chữ trên trang: giới thiệu, dự án, kỹ năng, chứng chỉ | `src/portfolio.js` |
+| Toàn bộ chữ trên trang: giới thiệu, dự án, kỹ năng, chứng chỉ | `src/portfolio.js` (tiếng Việt), `src/portfolio.en.js` (tiếng Anh) |
+| Cách chọn và đổi ngôn ngữ | `src/language.js` |
 | Màu, cỡ chữ, bố cục | `src/styles.css` |
 | Từng phần của trang | `src/components/` |
 | Toạ độ các điểm sạc vẽ ở đầu trang, lấy từ dự án [VoltRoute](https://github.com/MinhTan210905/VoltRoute) | `src/data/stations.js` |

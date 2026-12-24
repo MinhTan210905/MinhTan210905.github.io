@@ -1,12 +1,13 @@
 import React from "react";
-import {profile, plot} from "../portfolio";
+import {useContent} from "../language";
 import {total, total150} from "../data/stations";
 import StationPlot from "./StationPlot";
 import Skyline from "./Skyline";
 
-const format = number => number.toLocaleString("vi-VN");
-
 export default function Hero() {
+  const {ui, profile, plot} = useContent();
+  const format = number => number.toLocaleString(ui.locale);
+
   return (
     <section className="hero" id="top">
       <div className="wrap">
@@ -15,7 +16,7 @@ export default function Hero() {
         <p className="intro">{profile.intro}</p>
         <p className="actions">
           <a className="button" href="#du-an">
-            Xem dự án
+            {ui.seeProjects}
           </a>
           <a href={profile.github}>GitHub</a>
           <a href={profile.huggingface}>Hugging Face</a>

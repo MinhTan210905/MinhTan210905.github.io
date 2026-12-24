@@ -1,5 +1,23 @@
 // Toàn bộ nội dung của trang nằm trong file này.
-// Muốn sửa chữ, thêm dự án hay chứng chỉ thì chỉ cần sửa ở đây.
+// Muốn sửa chữ, thêm dự án hay chứng chỉ thì sửa ở đây, rồi sửa bản tiếng Anh
+// trong portfolio.en.js.
+
+export const ui = {
+  language: "vi",
+  locale: "vi-VN",
+  pageTitle: "Bùi Minh Tân | Sinh viên CNTT và Sư phạm Tin học",
+  pageDescription:
+    "Bùi Minh Tân, sinh viên năm 4 song ngành Công nghệ Thông tin và Sư phạm Tin học, Trường Đại học Sư phạm TP.HCM. Dự án web, AI cho giáo dục và nghiên cứu khoa học.",
+  switchLanguage: "English",
+  lightTheme: "Nền sáng",
+  darkTheme: "Nền tối",
+  sections: "Các phần của trang",
+  seeProjects: "Xem dự án",
+  readPaper: "Đọc bài báo",
+  minutes: "phút",
+  usedIn: "Đã dùng trong",
+  sourceCode: name => `Mã nguồn ${name}`
+};
 
 export const profile = {
   name: "Bùi Minh Tân",
@@ -14,6 +32,9 @@ export const profile = {
 };
 
 export const plot = {
+  label:
+    "Các điểm sạc xe điện từ Bắc vào Nam và các đảo của Việt Nam, có Hoàng Sa và Trường Sa, vẽ theo toạ độ",
+  cityNames: {},
   caption: (total, total150) =>
     `Hình chấm là ${total} trạm sạc xe điện công cộng đang hoạt động trong dữ liệu của VoltRoute, đồ án tìm đường của nhóm mình. Chấm to là ${total150} trạm có ghi công suất từ 150 kW. Ngôi sao là đảo chưa có trạm sạc.`
 };
@@ -69,8 +90,7 @@ export const projects = {
           title: "3,7 triệu tham số",
           items: ["Bản làm chung với nhóm", "Học từ 5.660 mẫu hỏi đáp"]
         }
-      ],
-      figure: "Hai bản của chatbot, đều báo cáo ở môn NLP"
+      ]
     },
     {
       name: "Lọc bình luận độc hại",
