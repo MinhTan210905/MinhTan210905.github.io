@@ -353,6 +353,35 @@ figcaption {
   fill: #ffff00;
 }
 
+/* Landmark 81 lên đèn hình cờ, chỉ ở nền tối */
+.landmark {
+  opacity: 0;
+  transition: opacity 1.2s ease-out;
+}
+:root[data-theme="dark"] .landmark {
+  opacity: 1;
+}
+.landmark-body {
+  fill: var(--middle);
+}
+.landmark-strips {
+  fill: none;
+  stroke: #f4ecd0;
+  stroke-width: 1.7;
+}
+.landmark-crown {
+  fill: #da251d;
+}
+.landmark-floors {
+  fill: none;
+  stroke: #7d120d;
+  stroke-width: 1;
+  opacity: 0.55;
+}
+.landmark-star {
+  fill: #ffff00;
+}
+
 /* Ghe chạy ngang sông, đi hết chiều rộng hình trong 75 giây */
 .boat {
   animation: sail 75s linear -20s infinite;
@@ -894,5 +923,8 @@ footer a:hover {
   .row,
   .lean {
     animation: none;
+  }
+  .landmark {
+    transition: none;
   }
 }

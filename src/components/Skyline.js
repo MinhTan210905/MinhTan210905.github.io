@@ -1,5 +1,6 @@
 import React from "react";
 import Flag from "./Flag";
+import Landmark from "./Landmark";
 
 // Đường chân trời Sài Gòn, vẽ bằng ba lớp từ xa tới gần.
 // Lớp gần có cùng màu với phần Nghiên cứu ngay bên dưới nên hai phần nối liền.
@@ -73,6 +74,7 @@ export default function Skyline() {
       <Flag />
       <path className="middle" d={middle} />
       <path className="windows" d={windows} />
+      <Landmark />
       <path className="cables" d={cables} />
       <path className="near" d={near} />
       <path className="openings" d={openings} />

@@ -1,6 +1,6 @@
 import React from "react";
 
-// Cờ Việt Nam tỉ lệ 3:2 trên đỉnh Bitexco. Gốc toạ độ là góc trên của lá cờ,
+// Cờ Việt Nam tỉ lệ 3:2 ở mép sân bay trực thăng Bitexco. Gốc toạ độ là góc trên của lá cờ,
 // sát cán. Mỗi khung hình là cả lá cờ uốn theo một nhịp của sóng, trình duyệt
 // tự nối các khung nên cờ bay liên tục.
 const width = 30;
@@ -60,8 +60,8 @@ const wantsStill = () =>
 export default function Flag() {
   const still = wantsStill();
   return (
-    <g transform="translate(689 8)">
-      <path className="flag-pole" d="M-1 38V-2" />
+    <g transform="translate(733 68)">
+      <path className="flag-pole" d="M-1 37V-2" />
       {shapes.map(shape => (
         <path key={shape.name} className={shape.name} d={shape.still}>
           {!still && (
