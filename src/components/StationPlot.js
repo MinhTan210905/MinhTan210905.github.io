@@ -1,6 +1,6 @@
 import React from "react";
 import {cities, slow, fast} from "../data/stations";
-import {hoangSa, truongSa, islands, islandsWithStations} from "../data/islands";
+import {hoangSa, truongSa, islands} from "../data/islands";
 
 // Chỗ đặt tên thành phố, tính từ chấm của thành phố đó ra phía biển.
 const labelOffset = {
@@ -8,9 +8,6 @@ const labelOffset = {
   "Đà Nẵng": [34, -34],
   "TP.HCM": [66, 66]
 };
-
-// Hai đảo phía tây nam ghi tên bên trái để không đè lên đất liền.
-const labelOnLeft = ["Phú Quốc", "Thổ Chu"];
 
 // Ngôi sao năm cánh có tâm ở (x, y), r là khoảng cách từ tâm tới đỉnh cánh.
 function star(x, y, r) {
@@ -31,7 +28,7 @@ export default function StationPlot() {
   return (
     <svg
       className="plot"
-      viewBox="-14 0 850 1064"
+      viewBox="0 0 836 1064"
       role="img"
       aria-label="Các điểm sạc xe điện từ Bắc vào Nam và các đảo của Việt Nam, có Hoàng Sa và Trường Sa, vẽ theo toạ độ"
     >
@@ -62,20 +59,6 @@ export default function StationPlot() {
           Trường Sa
         </text>
       </g>
-      {[...islands, ...islandsWithStations].map(({name, x, y}) => {
-        const left = labelOnLeft.includes(name);
-        return (
-          <text
-            key={name}
-            className="island"
-            x={left ? x - 17 : x + 17}
-            y={y + 8}
-            textAnchor={left ? "end" : "start"}
-          >
-            {name}
-          </text>
-        );
-      })}
     </svg>
   );
 }

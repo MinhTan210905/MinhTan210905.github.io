@@ -41,9 +41,3 @@ export const islands = [
   ["Phú Quý", 10.53, 108.94],
   ["Thổ Chu", 9.3, 103.47]
 ].map(place);
-
-// Hai đảo này có trạm sạc nên đã có chấm, chỉ cần ghi tên.
-export const islandsWithStations = [
-  ["Phú Quốc", 10.22, 103.98],
-  ["Côn Đảo", 8.69, 106.6]
-].map(place);

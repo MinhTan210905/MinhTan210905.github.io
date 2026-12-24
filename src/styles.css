@@ -300,10 +300,6 @@ figcaption {
   font-size: 28px;
   font-weight: 600;
 }
-.island {
-  fill: var(--ink);
-  font-size: 24px;
-}
 .plot-note {
   max-width: 540px;
   margin-top: 28px;
@@ -733,9 +729,6 @@ footer a:hover {
   }
   .city text {
     font-size: 32px;
-  }
-  .island {
-    font-size: 28px;
   }
   .research .wrap,
   .education .wrap,
