@@ -19,6 +19,37 @@ const cables =
 const openings =
   "M442 164a9 9 0 1 0 18 0a9 9 0 1 0 -18 0zM824 204a8 8 0 1 0 16 0a8 8 0 1 0 -16 0zM798 190a4 4 0 0 1 8 0v14h-8zM858 190a4 4 0 0 1 8 0v14h-8zM431 250v-26a6 6 0 0 1 12 0v26zM445 250v-30a6 6 0 0 1 12 0v30zM459 250v-26a6 6 0 0 1 12 0v26z";
 
+// Ghe gỗ chèo tay, mũi quay sang phải. Gốc toạ độ nằm giữa ghe, ngang mặt nước.
+const hull =
+  "M-48 -11Q-42 5 -28 5H26Q44 4 55 -18Q38 -9 20 -9H-30Q-40 -9 -48 -11z";
+const rim = "M-47 -9.5Q-40 -7 -30 -7H20Q38 -7 53 -15.5";
+const canopy = "M-22 -9V-17Q-22 -26 -12 -26H8Q18 -26 18 -17V-9z";
+const ribs = "M-12 -26V-9M-2 -26V-9M8 -26V-9";
+const rower = "M-41 -10V-20a4.5 4.5 0 0 1 9 0V-10z";
+const hat = "M-47 -23L-36.5 -32L-26 -23z";
+const oar = "M-34 -17L-58 3";
+
+// Sóng trước mũi ghe, che phần đáy chìm dưới nước.
+const ripples = `M-20 255${"q20 -5 40 0t40 0".repeat(19)}V262H-20z`;
+
+function Boat() {
+  return (
+    <g className="boat">
+      <g className="bob">
+        <path className="oar" d={oar} />
+        <path className="rower" d={rower} />
+        <path className="canopy" d={hat} />
+        <path className="canopy" d={canopy} />
+        <path className="ribs" d={ribs} />
+        <path className="hull" d={hull} />
+        <path className="rim" d={rim} />
+        <circle className="eye" cx="38" cy="-5" r="3" />
+        <circle className="pupil" cx="38.8" cy="-5" r="1.4" />
+      </g>
+    </g>
+  );
+}
+
 export default function Skyline() {
   return (
     <svg
@@ -34,6 +65,8 @@ export default function Skyline() {
       <path className="cables" d={cables} />
       <path className="near" d={near} />
       <path className="openings" d={openings} />
+      <Boat />
+      <path className="near" d={ripples} />
     </svg>
   );
 }

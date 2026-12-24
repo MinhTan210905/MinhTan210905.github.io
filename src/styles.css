@@ -339,6 +339,55 @@ figcaption {
   fill: var(--band-mark);
 }
 
+/* Ghe chạy ngang sông, đi hết chiều rộng hình trong 75 giây */
+.boat {
+  animation: sail 75s linear -20s infinite;
+}
+.bob {
+  animation: bob 2.4s ease-in-out infinite alternate;
+}
+.hull {
+  fill: var(--red);
+}
+.canopy {
+  fill: var(--sun);
+}
+.rower,
+.eye {
+  fill: #ffffff;
+}
+.pupil {
+  fill: #1c2233;
+}
+.oar,
+.rim,
+.ribs {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+.ribs {
+  stroke: var(--band);
+  stroke-width: 1.2;
+}
+@keyframes sail {
+  from {
+    transform: translate(-70px, 252px);
+  }
+  to {
+    transform: translate(1510px, 252px);
+  }
+}
+@keyframes bob {
+  from {
+    transform: translateY(-0.8px) rotate(-1deg);
+  }
+  to {
+    transform: translateY(0.8px) rotate(1deg);
+  }
+}
+
 /* Mép sóng nối hai phần khác màu */
 .wave {
   display: block;
@@ -785,5 +834,12 @@ footer a:hover {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .boat {
+    animation: none;
+    transform: translate(330px, 252px);
+  }
+  .bob {
+    animation: none;
   }
 }
