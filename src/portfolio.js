@@ -46,7 +46,7 @@ export const projects = {
       name: "Trợ lý Toán rời rạc",
       note: "Môn Xử lý ngôn ngữ tự nhiên (NLP), 2026",
       desc: "Chatbot giải đáp môn Toán rời rạc bằng mô hình Transformer huấn luyện từ đầu, không dựa vào mô hình có sẵn. Nhóm mình làm bản nhỏ trước, sau đó mình làm thêm bản 87 triệu tham số.",
-      tech: "Python, PyTorch, FastAPI, Google Colab, OpenAI API",
+      tech: "Python, PyTorch, FastAPI, Google Colab",
       links: [
         {
           text: "Mô hình 87M trên Hugging Face",
@@ -55,10 +55,6 @@ export const projects = {
         {
           text: "Mã nguồn bản 87M",
           link: "https://github.com/MinhTan210905/Toan-Roi-Rac-87M"
-        },
-        {
-          text: "Mã nguồn bản dùng API",
-          link: "https://github.com/MinhTan210905/Discrete-Math-Chatbot"
         }
       ],
       columns: [
@@ -72,16 +68,9 @@ export const projects = {
         {
           title: "3,7 triệu tham số",
           items: ["Bản làm chung với nhóm", "Học từ 5.660 mẫu hỏi đáp"]
-        },
-        {
-          title: "Dùng OpenAI API",
-          items: [
-            "Bản cho môn Thực hành nghề nghiệp",
-            "Tìm kiến thức liên quan rồi mới trả lời"
-          ]
         }
       ],
-      figure: "Ba bản của chatbot, hai bản đầu báo cáo ở môn NLP"
+      figure: "Hai bản của chatbot, đều báo cáo ở môn NLP"
     },
     {
       name: "Lọc bình luận độc hại",
