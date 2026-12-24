@@ -15,7 +15,7 @@ export const profile = {
 
 export const plot = {
   caption: (total, total150) =>
-    `Hình chấm là ${total} điểm sạc xe điện trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} điểm có công suất từ 150 kW.`
+    `Hình chấm là ${total} trạm sạc xe điện công cộng đang hoạt động trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} trạm có ghi công suất từ 150 kW.`
 };
 
 export const research = {
@@ -109,9 +109,18 @@ export const projects = {
     {
       name: "Khám phá TP.HCM",
       note: "Hỗ trợ đề tài NCKH của Khoa Giáo dục Tiểu học, 2025–2026",
-      desc: "Website giúp học sinh lớp 4 tìm hiểu địa lí, lịch sử và văn hóa thành phố qua bài đọc, trò chơi và một chatbot dùng Gemini. Mình hỗ trợ phần thiết kế prototype và làm web.",
+      desc: "Website giúp học sinh lớp 4 tìm hiểu địa lí, lịch sử và văn hóa thành phố qua bài đọc, trò chơi và một chatbot dùng Gemini. Trường, giáo viên và học sinh có tài khoản riêng, kèm sổ điểm. Mình hỗ trợ phần thiết kế prototype và làm web.",
       tech: "React, Node.js, Express, MySQL, Gemini API",
-      link: "https://github.com/MinhTan210905/DISCOVER-HO-CHI-MINH-CITY",
+      links: [
+        {
+          text: "Mở trang Khám phá TP.HCM",
+          link: "https://thanh-pho-em-yeu.vercel.app/"
+        },
+        {
+          text: "Mã nguồn Khám phá TP.HCM",
+          link: "https://github.com/MinhTan210905/DISCOVER-HO-CHI-MINH-CITY"
+        }
+      ],
       columns: [
         {
           title: "Địa lí",
@@ -150,9 +159,18 @@ export const projects = {
     {
       name: "VoltRoute",
       note: "Môn Trí tuệ nhân tạo, 2025",
-      desc: "Tìm đường cho ô tô điện bằng thuật toán A*, có tính mức pin, thời gian sạc, trạm thu phí và độ cao địa hình.",
-      tech: "Python, Streamlit, Folium, OSRM",
-      link: "https://github.com/MinhTan210905/VoltRoute",
+      desc: "Tìm đường cho ô tô điện bằng thuật toán A*, có tính mức pin, thời gian sạc, trạm thu phí và độ cao địa hình. Xe đi tới khi pin còn khoảng 40% mới tìm trạm sạc ở đoạn kế tiếp. Nhập được địa chỉ bất kỳ và mở lộ trình trong Google Maps.",
+      tech: "Python, Streamlit, MapLibre, Valhalla, Vercel",
+      links: [
+        {
+          text: "Dùng thử VoltRoute",
+          link: "https://volt-route-omega.vercel.app/"
+        },
+        {
+          text: "Mã nguồn VoltRoute",
+          link: "https://github.com/MinhTan210905/VoltRoute"
+        }
+      ],
       list: [
         "Đi nhanh nhất",
         "Quãng đường ngắn nhất",
