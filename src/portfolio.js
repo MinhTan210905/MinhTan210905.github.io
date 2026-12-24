@@ -157,6 +157,28 @@ export const projects = {
       figure: "Cách xác nhận một lần giao sách"
     },
     {
+      name: "LeafScan",
+      note: "Đồ án nhóm, môn Học máy và Xử lý ảnh số, 2025",
+      desc: "Nhận ra 12 bệnh trên lá ớt chuông, khoai tây và cà chua từ một tấm ảnh. Mô hình CNN huấn luyện từ đầu, đúng 94,85% trên 2.076 ảnh kiểm tra chụp từng lá trên nền trơn.",
+      tech: "Python, TensorFlow, OpenCV, Flask, Vercel",
+      links: [
+        {
+          text: "Dùng thử LeafScan",
+          link: "https://leafscan-zeta.vercel.app/"
+        },
+        {
+          text: "Mã nguồn LeafScan",
+          link: "https://github.com/MinhTan210905/LeafScan"
+        }
+      ],
+      steps: [
+        "Tách lá khỏi nền theo ngưỡng màu",
+        "Tăng tương phản để vết bệnh hiện rõ",
+        "CNN chọn bệnh khớp nhất, báo khi chưa chắc"
+      ],
+      figure: "Từ ảnh chụp tới kết quả"
+    },
+    {
       name: "VoltRoute",
       note: "Môn Trí tuệ nhân tạo, 2025",
       desc: "Tìm đường cho ô tô điện bằng thuật toán A*, có tính mức pin, thời gian sạc, trạm thu phí và độ cao địa hình. Xe đi tới khi pin còn khoảng 40% mới tìm trạm sạc ở đoạn kế tiếp. Nhập được địa chỉ bất kỳ và mở lộ trình trong Google Maps.",
@@ -214,8 +236,8 @@ export const skills = {
     {
       name: "AI và dữ liệu",
       items:
-        "Python, PyTorch, Transformers, Streamlit, Gemini API, OpenAI API, truy xuất kiến thức (RAG)",
-      used: "Trợ lý Toán rời rạc, Lọc bình luận độc hại, VoltRoute"
+        "Python, PyTorch, TensorFlow, OpenCV, Transformers, Streamlit, Gemini API, OpenAI API, truy xuất kiến thức (RAG)",
+      used: "Trợ lý Toán rời rạc, Lọc bình luận độc hại, LeafScan, VoltRoute"
     },
     {
       name: "Ứng dụng máy tính",
