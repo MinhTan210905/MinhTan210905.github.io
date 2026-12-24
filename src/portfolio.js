@@ -53,6 +53,10 @@ export const projects = {
           link: "https://huggingface.co/Minhtan210905/Toan-Roi-Rac-87M"
         },
         {
+          text: "Mã nguồn bản 87M",
+          link: "https://github.com/MinhTan210905/Toan-Roi-Rac-87M"
+        },
+        {
           text: "Mã nguồn bản dùng API",
           link: "https://github.com/MinhTan210905/Discrete-Math-Chatbot"
         }
