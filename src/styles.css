@@ -359,6 +359,8 @@ figcaption {
 .pupil {
   fill: #1c2233;
 }
+.arm,
+.blade,
 .oar,
 .rim,
 .ribs {
@@ -366,6 +368,25 @@ figcaption {
   stroke: #ffffff;
   stroke-width: 1.6;
   stroke-linecap: round;
+}
+.oar,
+.blade {
+  stroke: var(--sun);
+}
+.blade {
+  stroke-width: 4;
+}
+.arm {
+  stroke-width: 3;
+}
+/* Người chèo ngả theo mái chèo, một nhịp đẩy và kéo là 2,8 giây */
+.row {
+  transform-origin: -44px -8px;
+  animation: row 1.4s ease-in-out infinite alternate;
+}
+.lean {
+  transform-origin: -38px -10px;
+  animation: lean 1.4s ease-in-out infinite alternate;
 }
 .ribs {
   stroke: var(--band);
@@ -377,6 +398,22 @@ figcaption {
   }
   to {
     transform: translate(1510px, 252px);
+  }
+}
+@keyframes row {
+  from {
+    transform: rotate(-15deg);
+  }
+  to {
+    transform: rotate(16deg);
+  }
+}
+@keyframes lean {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(9deg);
   }
 }
 @keyframes bob {
@@ -839,7 +876,9 @@ footer a:hover {
     animation: none;
     transform: translate(330px, 252px);
   }
-  .bob {
+  .bob,
+  .row,
+  .lean {
     animation: none;
   }
 }

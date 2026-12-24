@@ -25,9 +25,12 @@ const hull =
 const rim = "M-47 -9.5Q-40 -7 -30 -7H20Q38 -7 53 -15.5";
 const canopy = "M-22 -9V-17Q-22 -26 -12 -26H8Q18 -26 18 -17V-9z";
 const ribs = "M-12 -26V-9M-2 -26V-9M8 -26V-9";
-const rower = "M-41 -10V-20a4.5 4.5 0 0 1 9 0V-10z";
-const hat = "M-47 -23L-36.5 -32L-26 -23z";
-const oar = "M-34 -17L-58 3";
+const rower = "M-42 -7V-26a4 4 0 0 1 8 0V-7z";
+const hat = "M-49 -27L-38 -37L-27 -27z";
+// Mái chèo tựa vào be ghe ở (-44, -8) và xoay quanh điểm đó.
+const oar = "M-27 -20.75L-62 5.5";
+const blade = "M-56 1L-64 7";
+const arm = "M-36.5 -22.5L-29 -19";
 
 // Sóng trước mũi ghe, che phần đáy chìm dưới nước.
 const ripples = `M-20 255${"q20 -5 40 0t40 0".repeat(19)}V262H-20z`;
@@ -36,15 +39,21 @@ function Boat() {
   return (
     <g className="boat">
       <g className="bob">
-        <path className="oar" d={oar} />
-        <path className="rower" d={rower} />
-        <path className="canopy" d={hat} />
+        <g className="lean">
+          <path className="rower" d={rower} />
+          <path className="canopy" d={hat} />
+        </g>
         <path className="canopy" d={canopy} />
         <path className="ribs" d={ribs} />
         <path className="hull" d={hull} />
         <path className="rim" d={rim} />
         <circle className="eye" cx="38" cy="-5" r="3" />
         <circle className="pupil" cx="38.8" cy="-5" r="1.4" />
+        <g className="row">
+          <path className="oar" d={oar} />
+          <path className="blade" d={blade} />
+          <path className="arm" d={arm} />
+        </g>
       </g>
     </g>
   );
