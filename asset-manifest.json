@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.687ecd06.css",
-    "main.js": "/static/js/main.e9be009f.js",
+    "main.js": "/static/js/main.6476617c.js",
     "static/media/be-vietnam-pro-latin-600-normal.woff2": "/static/media/be-vietnam-pro-latin-600-normal.bf1f1e21af6340f05cc0.woff2",
     "static/media/be-vietnam-pro-latin-400-normal.woff2": "/static/media/be-vietnam-pro-latin-400-normal.a3efcba8433061279800.woff2",
     "static/media/be-vietnam-pro-vietnamese-600-normal.woff2": "/static/media/be-vietnam-pro-vietnamese-600-normal.02f58871f3c9ada811de.woff2",
@@ -10,10 +10,10 @@
     "static/media/phudu-vietnamese-700-normal.woff2": "/static/media/phudu-vietnamese-700-normal.90dbc2a29f11b57fb7cb.woff2",
     "index.html": "/index.html",
     "main.687ecd06.css.map": "/static/css/main.687ecd06.css.map",
-    "main.e9be009f.js.map": "/static/js/main.e9be009f.js.map"
+    "main.6476617c.js.map": "/static/js/main.6476617c.js.map"
   },
   "entrypoints": [
     "static/css/main.687ecd06.css",
-    "static/js/main.e9be009f.js"
+    "static/js/main.6476617c.js"
   ]
 }
