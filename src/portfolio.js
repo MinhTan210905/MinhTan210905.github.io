@@ -15,7 +15,7 @@ export const profile = {
 
 export const plot = {
   caption: (total, total150) =>
-    `Hình chấm là ${total} trạm sạc xe điện công cộng đang hoạt động trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} trạm có ghi công suất từ 150 kW.`
+    `Hình chấm là ${total} trạm sạc xe điện công cộng đang hoạt động trong dữ liệu của VoltRoute, đồ án tìm đường của mình. Chấm to là ${total150} trạm có ghi công suất từ 150 kW. Ngôi sao là đảo chưa có trạm sạc.`
 };
 
 export const research = {
