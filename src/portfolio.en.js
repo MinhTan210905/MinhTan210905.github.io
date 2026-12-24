@@ -64,7 +64,7 @@ export const projects = {
   featured: [
     {
       name: "Discrete Math Assistant",
-      note: "Natural Language Processing (NLP) course, 2026",
+      note: "Natural Language Processing course, 2026",
       desc: "A chatbot that answers discrete mathematics questions in Vietnamese, using a Transformer model trained from scratch rather than an existing one. My team built a small version first, then I made an 87-million-parameter version.",
       tech: "Python, PyTorch, FastAPI, Google Colab",
       links: [
@@ -167,7 +167,7 @@ export const projects = {
     },
     {
       name: "BookSwap",
-      note: "Team project, PHP Programming course, 2026",
+      note: "PHP Programming course, 2026",
       desc: "A place for students at our university to buy, sell and swap books and study materials. Posts and comments go through two word filters: pattern matching first, then Gemini.",
       tech: "PHP, CodeIgniter, MySQL, Gemini API",
       link: "https://github.com/MinhTan210905/PHP_CodeIgniter_TradingDocument",
@@ -180,7 +180,7 @@ export const projects = {
     },
     {
       name: "LeafScan",
-      note: "Team project, Machine Learning and Digital Image Processing courses, 2025",
+      note: "Machine Learning and Digital Image Processing courses, 2025",
       desc: "Recognizes 12 diseases on bell pepper, potato and tomato leaves from one photo. The CNN was trained from scratch and is 94.85% accurate on 2,076 test photos of single leaves on a plain background.",
       tech: "Python, TensorFlow, OpenCV, Flask, Vercel",
       links: [
@@ -202,7 +202,7 @@ export const projects = {
     },
     {
       name: "VoltRoute",
-      note: "Team project, Artificial Intelligence course, 2025",
+      note: "Artificial Intelligence course, 2025",
       desc: "Plans routes for electric cars in Vietnam with the A* algorithm, taking battery level, charging time, tolls and elevation into account. The car drives until the battery is at about 40% before looking for a station on the next stretch. You can type any address and open the route in Google Maps.",
       tech: "Python, Streamlit, MapLibre, Valhalla, Vercel",
       links: [
@@ -240,7 +240,7 @@ export const projects = {
     },
     {
       name: "BookVerse",
-      desc: "Bookstore management: stock, invoices, debts and sales reports. Team project.",
+      desc: "Bookstore management: stock, invoices, debts and sales reports.",
       tech: "C#, WinForms, SQL Server",
       link: "https://github.com/MinhTan210905/BookVerse"
     }
